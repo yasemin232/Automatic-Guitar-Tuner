@@ -11,11 +11,11 @@ This submission contains the Guitar10.1 firmware used for the working electronic
 
 ## Files
 
-- `BenchFirmware/Guitar10/Guitar10.ino` — final working Arduino sketch (Guitar10.1).
+- `BenchFirmware/Guitar10/Guitar10.ino` — final working Arduino sketch.
 - `Hardware/Wiring.svg` — labeled electrical interconnection diagram.
 - `Hardware/Wiring.md` — complete pin assignments, power wiring and hardware list.
 - `Mechanical/` — original five printable STL designs, editable OpenSCAD source, and print notes.
-- `Guitar10_1_Project_Report (1).pdf` — five-page project report, supplied by the student without changes.
+- `Project_Report.pdf` — five-page project report, supplied by the student without changes.
 - `TESTING.md` — reproducible bench checks and known limitations.
 - `DEPENDENCIES.md` — required Arduino tools and libraries.
 
