@@ -1,8 +1,5 @@
 # Automatic Guitar Tuner with Arduino
 
-**Course:** Microprocessors and Microcontrollers — Midterm Project
-**Intended public repository:** https://github.com/yasemin232/Automatic-Guitar-Tuner
-
 ## Project overview
 
 An Arduino UNO samples an analog microphone signal, estimates the fundamental frequency of a selected guitar string with normalized autocorrelation, compares the measured pitch with its reference, and displays the state on a 16×2 LCD. Three buttons select a string and start or stop measurement. A ULN2003 driver controls a 5 V geared stepper motor in small, bounded increments. The printed enclosure houses the electronics.
@@ -53,7 +50,3 @@ Select the string and press the middle button. Pluck the open string or use a re
 ## Test and safety
 
 The electrical bench tests are documented in TESTING.md and the report. The firmware bounds movement to 10 groups, 120 total steps and a nominal 30-second session. These software limits do not guarantee mechanical safety. The motor direction is fixed in software and must be calibrated for each mounting/string arrangement. The rigid coupler has no torque limiter. Do not demonstrate on a valuable guitar. For bench tests keep the motor detached from a tuning peg; for mechanical tuning use a low-cost string fixture only after direction, alignment, torque limits and stopping behavior have been verified. Do not use force on the peg. A mechanical cutoff switch was planned but is not installed in the documented prototype.
-
-## Submission
-
-Use the actual operating-prototype video (show the student's face and correct operation; no more than 30 seconds, 720p, 60 fps). Add it to the root of this folder. Publish the same complete folder to the public GitHub repository linked above, then compress the entire folder into a single ZIP and upload that ZIP through ALMS. Verify the repository URL is real, public and opens the submitted contents. Print the provided five-page report double-sided and sign it for presentation.
