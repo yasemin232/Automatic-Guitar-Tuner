@@ -1,7 +1,6 @@
 # Automatic Guitar Tuner with Arduino
 
-**Course:** Microprocessors and Microcontrollers — Midterm Project, Group A / Project 11  
-**Student:** Yasemin Özkan — 24040102010  
+**Course:** Microprocessors and Microcontrollers — Midterm Project
 **Intended public repository:** https://github.com/yasemin232/Automatic-Guitar-Tuner
 
 ## Project overview
